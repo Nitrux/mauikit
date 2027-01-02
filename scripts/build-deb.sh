@@ -23,7 +23,8 @@ source_dir="$repo_root/mauikit-src"
 
 # -- Configure build.
 
-# MauiKit software must be built with CMake and ECM; never use Meson.
+#--  MauiKit software must be built with CMake and ECM; never use Meson.
+
 build_dir="$repo_root/build"
 cmake_dir="$build_dir/cmake"
 stage_dir="$build_dir/package"
